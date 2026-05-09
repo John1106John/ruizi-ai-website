@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% -10%, rgba(124, 156, 255, 0.18), transparent 60%),
+    radial-gradient(ellipse 60% 40% at 90% 10%, rgba(61, 99, 235, 0.12), transparent 60%),
+    #05070a;
+  color: #e6e8ee;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(124, 156, 255, 0.35);
+  color: #fff;
+}

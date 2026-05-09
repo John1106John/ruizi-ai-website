@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Ruizi.AI — 睿子資訊工作室",
+    "description": "Ruizi.AI 打造下一世代 AI 工作流產品。Agentic Studio 為總監級多代理人編排平台，RiluTrip 為 AI 智慧旅遊規劃。"
+  },
+  "nav": {
+    "products": "產品",
+    "about": "關於",
+    "contact": "聯絡",
+    "switchLocale": "EN"
+  },
+  "hero": {
+    "eyebrow": "AI Studio · Taiwan",
+    "title": "把 AI 變成可以指揮的勞動力",
+    "subtitle": "Ruizi.AI（睿子資訊工作室）打造透明、可控、可訓練的 AI 工作流產品,讓專業人士從操作者升級為總監。",
+    "ctaPrimary": "查看產品",
+    "ctaSecondary": "聯絡我們"
+  },
+  "products": {
+    "sectionTitle": "產品線",
+    "sectionSubtitle": "兩款主力產品,共享一套以人為本的 AI 工作流哲學。",
+    "agentic": {
+      "badge": "旗艦產品 · MVP 開發中",
+      "name": "Agentic Studio",
+      "tagline": "AI 勞動力編排系統",
+      "description": "使用者擔任「總監」,在視覺化 Workflow 畫布上調度多位 AI 員工。獨家五層維度記憶引擎終結幻覺,Mentor Agent 將自然語言指正轉為員工永久技能。",
+      "features": {
+        "f1": "多代理人編排與 Subagent 隔離",
+        "f2": "5 層動態記憶 + pgvector 檢索",
+        "f3": "人在迴圈精密模式 + Mentor 訓練",
+        "f4": "5 大模型供應商整合(Anthropic / OpenAI / Gemini / xAI / NVIDIA)"
+      },
+      "cta": "了解更多"
+    },
+    "rilutrip": {
+      "badge": "已上線",
+      "name": "RiluTrip",
+      "tagline": "AI 智慧旅遊規劃",
+      "description": "輸入想去的地點,AI 自動產出可執行的行程,內建路線最佳化,讓每一天的旅行不繞遠路。",
+      "features": {
+        "f1": "多目的地行程自動生成",
+        "f2": "路線最佳化(時間 / 距離)",
+        "f3": "個人化偏好調整"
+      },
+      "cta": "前往 rilutrip.com"
+    }
+  },
+  "about": {
+    "sectionTitle": "關於我們",
+    "lead": "睿子資訊工作室(Ruizi.AI)由兩位 AI 與系統工程背景的共同創辦人於台灣成立,專注打造「人機協作」級別的 AI 工作流產品。",
+    "team": {
+      "title": "團隊",
+      "members": {
+        "eric": {
+          "name": "洪睿廷 Ruei-Ting (Eric) Hung",
+          "role": "CTO & Co-founder",
+          "bio": "前趨勢科技 AI Agent 架構師,以 LangChain + MCP 工具鏈打造自動化工作流,讓 QA 週期提升 100 倍。ICPC 亞洲區銅牌、成大資工。"
+        },
+        "zongbo": {
+          "name": "林宗博 Zongbo Lin",
+          "role": "CEO & Co-founder",
+          "bio": "多代理人編排與 RAG 平台專家。AMD AI Agent Hackathon 第二名(隊伍 Tourist Brigade)。清大計量財務,將數理嚴謹度帶入 AI 決策邏輯。"
+        }
+      }
+    }
+  },
+  "contact": {
+    "sectionTitle": "聯絡我們",
+    "lead": "對 Agentic Studio Beta、RiluTrip 合作或投資有興趣?歡迎來信。",
+    "emailLabel": "Email",
+    "locationLabel": "據點",
+    "location": "新竹 · 台灣"
+  },
+  "footer": {
+    "copyright": "© {year} 睿子資訊工作室 Ruizi.AI. 保留所有權利。",
+    "tagline": "Built in Hsinchu, Taiwan."
+  }
+}
