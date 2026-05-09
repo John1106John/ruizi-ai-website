@@ -23,12 +23,13 @@
       "badge": "旗艦產品 · MVP 開發中",
       "name": "Agentic Studio",
       "tagline": "AI 勞動力編排系統",
-      "description": "使用者擔任「總監」,在視覺化 Workflow 畫布上調度多位 AI 員工。獨家五層維度記憶引擎終結幻覺,Mentor Agent 將自然語言指正轉為員工永久技能。",
+      "description": "使用者擔任「總監」,在視覺化 Workflow 畫布上調度多位 AI 員工。獨家五層維度記憶引擎終結幻覺,Mentor Agent 將自然語言指正轉為員工永久技能。訓練好的員工可跨專案分享、轉手給隊友,或上架 Skill Market 出租。",
       "features": {
         "f1": "多代理人編排與 Subagent 隔離",
         "f2": "5 層動態記憶 + pgvector 檢索",
         "f3": "人在迴圈精密模式 + Mentor 訓練",
-        "f4": "5 大模型供應商整合(Anthropic / OpenAI / Gemini / xAI / NVIDIA)"
+        "f4": "AI 員工可跨專案、跨團隊分享,或上架 Skill Market",
+        "f5": "5 大模型供應商整合(Anthropic / OpenAI / Gemini / xAI / NVIDIA)"
       },
       "cta": "了解更多"
     },

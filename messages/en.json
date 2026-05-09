@@ -23,12 +23,13 @@
       "badge": "Flagship · MVP in development",
       "name": "Agentic Studio",
       "tagline": "AI labor orchestration platform",
-      "description": "Users act as Directors, orchestrating a team of AI workers on a visual workflow canvas. A proprietary 5-tier memory engine ends hallucination, and a Mentor Agent turns natural-language corrections into permanent worker skills.",
+      "description": "Users act as Directors, orchestrating a team of AI workers on a visual workflow canvas. A proprietary 5-tier memory engine ends hallucination, and a Mentor Agent turns natural-language corrections into permanent worker skills. Trained workers stay portable — share across projects, hand to teammates, or publish to the Skill Market.",
       "features": {
         "f1": "Multi-agent orchestration with Subagent isolation",
         "f2": "5-tier dynamic memory backed by pgvector retrieval",
         "f3": "Human-in-the-loop precision mode + Mentor training",
-        "f4": "Five LLM providers integrated (Anthropic / OpenAI / Gemini / xAI / NVIDIA)"
+        "f4": "Shareable AI workers — across projects, teammates, or the Skill Market",
+        "f5": "Five LLM providers integrated (Anthropic / OpenAI / Gemini / xAI / NVIDIA)"
       },
       "cta": "Learn more"
     },

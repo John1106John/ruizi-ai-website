@@ -42,6 +42,10 @@ export default function Products() {
                 <span className="text-accent-400 mt-0.5">▸</span>
                 {t("agentic.features.f4")}
               </li>
+              <li className="flex gap-2">
+                <span className="text-accent-400 mt-0.5">▸</span>
+                {t("agentic.features.f5")}
+              </li>
             </ul>
             <div className="mt-8">
               <a
